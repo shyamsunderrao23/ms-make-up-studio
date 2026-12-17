@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FCF5EB;
+    color: #111111;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+.font-serif-display {
+  font-family: 'Fraunces', Georgia, serif;
+  font-variation-settings: "opsz" 144, "SOFT" 100, "WONK" 1;
+}
+
+.font-script {
+  font-family: 'Nanum Brush Script', cursive;
+}
+
+.font-sans-ui {
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
