@@ -65,7 +65,7 @@ export default function FooterSection() {
                 Let&apos;s discuss
               </span>
               <span className="font-serif-display text-6xl sm:text-8xl md:text-[104px] tracking-[-0.015em] font-normal whitespace-nowrap px-6">
-                MS MAKE UP STUDIO
+                MS MAKEUP STUDIO AND ACADEMY
               </span>
             </div>
           ))}
@@ -78,9 +78,13 @@ export default function FooterSection() {
           {/* Col 1: Contact */}
           <div className="footer-col lg:col-span-4 space-y-4">
             <p className="text-xs text-[#9C968E]">Book your bridal look or academy batch</p>
-            <p className="font-serif-display text-3xl sm:text-[32px] text-white tracking-tight">
-              +91 98765 43210
-            </p>
+            <a
+              href="tel:9652440024"
+              className="block font-serif-display text-3xl sm:text-[32px] text-white tracking-tight hover:text-[#C8B8A6] transition-colors"
+            >
+              9652440024
+            </a>
+            <p className="text-xs text-[#C8B8A6]">Nizampet, Hyderabad 500090</p>
             <p className="text-xs text-[#9C968E]">hello@msmakeupstudio.com</p>
             <div className="pt-3 flex flex-wrap gap-5 text-[11px] uppercase tracking-[0.14em] text-[#B8B1A8]">
               <a href="#contact" className="hover:text-white transition-colors">
@@ -132,7 +136,7 @@ export default function FooterSection() {
               Join our newsletter
             </h4>
             <p className="text-xs text-[#9C968E] leading-relaxed mb-5 max-w-sm">
-              Receive upcoming MS MAKE UP STUDIO batch dates, bridal seasonal offers, and beauty editorials.
+              Receive upcoming MS MAKEUP STUDIO AND ACADEMY batch dates, bridal seasonal offers, and beauty editorials.
             </p>
             <form onSubmit={handleSubscribe} className="flex items-center border-b border-[#3A3A3A] pb-2.5">
               <input
@@ -152,7 +156,7 @@ export default function FooterSection() {
             </form>
             {subscribed && (
               <p className="text-[11px] text-[#C8B8A6] mt-2">
-                Thank you for subscribing to MS MAKE UP STUDIO.
+                Thank you for subscribing to MS MAKEUP STUDIO AND ACADEMY.
               </p>
             )}
           </div>
@@ -161,7 +165,7 @@ export default function FooterSection() {
         {/* Bottom Copyright & Back to Top */}
         <div className="pt-8 text-center space-y-4">
           <p className="text-[11px] text-[#7D776F]">
-            &copy; {CURRENT_YEAR} MS MAKE UP STUDIO. All rights reserved.
+            &copy; {CURRENT_YEAR} MS MAKEUP STUDIO AND ACADEMY · Nizampet, Hyderabad 500090. All rights reserved.
           </p>
           <div>
             <button

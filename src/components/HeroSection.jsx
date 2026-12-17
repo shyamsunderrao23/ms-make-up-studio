@@ -54,7 +54,7 @@ export default function HeroSection() {
         <div className="hero-split-left relative h-[360px] md:h-auto overflow-hidden bg-[#E7E7E5]">
           <img
             src="/images/hero-split-left.jpg"
-            alt="Natural beauty & skincare treatment at MS MAKE UP STUDIO"
+            alt="Natural beauty & skincare treatment at MS MAKEUP STUDIO AND ACADEMY"
             className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-700"
           />
         </div>
@@ -87,7 +87,7 @@ export default function HeroSection() {
         <div className="hero-split-right relative h-[360px] md:h-auto overflow-hidden bg-[#E7E7E5]">
           <img
             src="/images/hero-split-right.jpg"
-            alt="Glowing skin & makeup studio portrait at MS MAKE UP STUDIO"
+            alt="Glowing skin & makeup studio portrait at MS MAKEUP STUDIO AND ACADEMY"
             className="w-full h-full object-cover object-center hover:scale-[1.03] transition-transform duration-700"
           />
         </div>

@@ -23,7 +23,7 @@ export const SERVICE_BANNERS = [
     ctaLabel: 'SHOP NOW',
     arch: 'top',
     description:
-      'Glass-skin prep, lymphatic sculpting, and barrier-hydrating treatments designed by MS MAKE UP STUDIO specialists for a luminous base.',
+      'Glass-skin prep, lymphatic sculpting, and barrier-hydrating treatments designed by MS MAKEUP STUDIO AND ACADEMY specialists for a luminous base.',
     image: '/images/svc-skincare.jpg',
     fallbackColor: 'from-stone-200 to-stone-300',
   },
@@ -35,7 +35,7 @@ export const SERVICE_BANNERS = [
     ctaLabel: 'SHOP NOW',
     arch: 'bottom',
     description:
-      'Editorial waves, traditional floral bridal buns, silky blowouts, and restorative scalp therapy at MS MAKE UP STUDIO.',
+      'Editorial waves, traditional floral bridal buns, silky blowouts, and restorative scalp therapy at MS MAKEUP STUDIO AND ACADEMY.',
     image: '/images/svc-haircare.jpg',
     fallbackColor: 'from-amber-50 to-stone-200',
   },
@@ -47,7 +47,7 @@ export const SERVICE_BANNERS = [
     ctaLabel: 'SHOP NOW',
     arch: 'top',
     description:
-      'Delicate floral, warm amber, and long-wear botanical hair & body mists crafted to complete your MS MAKE UP STUDIO look.',
+      'Delicate floral, warm amber, and long-wear botanical hair & body mists crafted to complete your MS MAKEUP STUDIO AND ACADEMY look.',
     image: '/images/svc-fragrance.jpg',
     fallbackColor: 'from-neutral-100 to-stone-200',
   },
@@ -114,7 +114,7 @@ export const EXTRA_PRODUCTS = [
     name: 'Makeup Eyeshadow',
     price: 42.0,
     category: 'PRO PALETTE',
-    description: '18 ultra-blendable rose, bronze, and editorial shimmer shades curated by MS MAKE UP STUDIO artists.',
+    description: '18 ultra-blendable rose, bronze, and editorial shimmer shades curated by MS MAKEUP STUDIO AND ACADEMY artists.',
     image: '/images/prod-eyeshadow.jpg',
   },
   {
@@ -151,7 +151,7 @@ export const PORTFOLIO_ITEMS = [
     filterGroup: 'Editorial',
     title: 'Beauty Canvas Collection',
     image: '/images/port-canvas.jpg',
-    description: 'Avant-garde luminous skin and UV pigment storytelling created by our senior MS MAKE UP STUDIO artists.',
+    description: 'Avant-garde luminous skin and UV pigment storytelling created by our senior MS MAKEUP STUDIO AND ACADEMY artists.',
   },
   {
     id: 'glamour-portfolio',
@@ -217,7 +217,7 @@ export const JOURNAL_ARTICLES = [
     tag: 'TECHNIQUE · 5 MIN READ',
     title: 'Glow getter in makeup mastery',
     excerpt:
-      'Inside the MS MAKE UP STUDIO brush techniques for seamless liner precision, custom lash placement, and camera-ready radiance.',
+      'Inside the MS MAKEUP STUDIO AND ACADEMY brush techniques for seamless liner precision, custom lash placement, and camera-ready radiance.',
     image: '/images/journal-1.jpg',
   },
   {

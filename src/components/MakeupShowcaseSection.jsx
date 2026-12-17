@@ -13,7 +13,7 @@ const BENTO_MAKEUPS = {
     subtitle: 'Traditional, Reception & Luxury HD Bridal',
     duration: '150 Min Bridal Studio Session',
     description:
-      'Bespoke bridal makeup crafted by MS MAKE UP STUDIO senior artists—waterproof, flash-friendly HD base, custom eye artistry, and hair & veil setting.',
+      'Bespoke bridal makeup crafted by MS MAKEUP STUDIO AND ACADEMY senior artists—waterproof, flash-friendly HD base, custom eye artistry, and hair & veil setting.',
   },
   middleTop: {
     id: 'hd-glow-makeup',
@@ -52,7 +52,7 @@ const BENTO_MAKEUPS = {
     subtitle: 'Editorial Shoots, Runway & Academy Training',
     duration: 'Portfolio Shoot & Masterclass',
     description:
-      'High-fashion creative pigments, graphic liner, and portfolio-ready beauty direction by MS MAKE UP STUDIO lead educators.',
+      'High-fashion creative pigments, graphic liner, and portfolio-ready beauty direction by MS MAKEUP STUDIO AND ACADEMY lead educators.',
   },
 };
 

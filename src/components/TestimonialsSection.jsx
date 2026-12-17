@@ -6,7 +6,7 @@ const CLIENT_REVIEWS = [
     id: 'review-1',
     service: '"Bridal HD Makeup"',
     quote:
-      '“I wanted natural, luminous bridal skin that still felt lightweight all night. MS MAKE UP STUDIO nailed my look—my base stayed flawless for 14 hours straight without caking!”',
+      '“I wanted natural, luminous bridal skin that still felt lightweight all night. MS MAKEUP STUDIO AND ACADEMY nailed my look—my base stayed flawless for 14 hours straight without caking!”',
     name: 'Ananya Sharma',
     location: 'Bridal Client · Mumbai',
     image: '/images/story-makeup-1.jpg',
@@ -26,7 +26,7 @@ const CLIENT_REVIEWS = [
     id: 'review-3',
     service: '"Pro Makeup Academy"',
     quote:
-      '“Joining the MS MAKE UP STUDIO certification batch transformed my confidence. From undertone theory to live bridal shoots, the hands-on mentorship gave me my first paying clients.”',
+      '“Joining the MS MAKEUP STUDIO AND ACADEMY certification batch transformed my confidence. From undertone theory to live bridal shoots, the hands-on mentorship gave me my first paying clients.”',
     name: 'Riya Kapoor',
     location: 'Academy Graduate · Delhi',
     image: '/images/look-1.jpg',

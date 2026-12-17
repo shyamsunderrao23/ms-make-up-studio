@@ -42,13 +42,12 @@ export default function Navbar({ cartCount, onOpenCart, onOpenBooking, onOpenSea
               <span>Search here...</span>
             </button>
 
-            <button
-              type="button"
-              onClick={onOpenBooking}
-              className="hidden md:flex items-center px-4 h-full border-l border-[#E4DACB] hover:bg-[#F3EADF] transition-colors cursor-pointer"
+            <a
+              href="#contact"
+              className="hidden md:flex items-center px-4 h-full border-l border-[#E4DACB] hover:bg-[#F3EADF] transition-colors"
             >
-              Find a store
-            </button>
+              Nizampet, Hyderabad 500090
+            </a>
 
             <button
               type="button"
@@ -89,9 +88,9 @@ export default function Navbar({ cartCount, onOpenCart, onOpenBooking, onOpenSea
           {/* Brand Logo */}
           <a
             href="#home"
-            className="font-sans-ui text-xl sm:text-[24px] font-medium tracking-[-0.02em] text-[#111111] whitespace-nowrap"
+            className="font-sans-ui text-base sm:text-[21px] font-medium tracking-[-0.02em] text-[#111111] whitespace-nowrap"
           >
-            MS MAKE UP STUDIO
+            MS MAKEUP STUDIO AND ACADEMY
           </a>
 
           {/* Right-Aligned Navigation Links */}

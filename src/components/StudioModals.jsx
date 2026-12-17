@@ -28,7 +28,7 @@ export function BookingModal({ open, initialTopic, onClose }) {
         </button>
 
         <p className="text-[10px] uppercase tracking-[0.2em] text-[#7A7168]">
-          MS MAKE UP STUDIO
+          MS MAKEUP STUDIO AND ACADEMY · Nizampet, Hyderabad 500090
         </p>
         <h3 className="font-serif-display text-2xl sm:text-3xl mt-1">
           {submitted ? 'Request Received' : 'Book a Session or Enroll'}
@@ -78,7 +78,7 @@ export function BookingModal({ open, initialTopic, onClose }) {
                   required
                   value={phone}
                   onChange={(e) => setPhone(e.target.value)}
-                  placeholder="+91 98765 43210"
+                  placeholder="9652440024"
                   className="w-full border border-[#D8CFC3] bg-white/70 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-[#111111]"
                 />
               </div>

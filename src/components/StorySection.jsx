@@ -10,15 +10,15 @@ const STORY_MILESTONES = [
 const MAKEUP_SLIDES = [
   {
     src: '/images/story-makeup-1.jpg',
-    alt: 'Makeup artist applying luminous bridal blush at MS MAKE UP STUDIO',
+    alt: 'Makeup artist applying luminous bridal blush at MS MAKEUP STUDIO AND ACADEMY',
   },
   {
     src: '/images/journal-1.jpg',
-    alt: 'Precision eyeliner and lash artistry at MS MAKE UP STUDIO',
+    alt: 'Precision eyeliner and lash artistry at MS MAKE UP STUDIO AND ACADEMY',
   },
   {
     src: '/images/story-makeup-2.jpg',
-    alt: 'Lip brush satin lipstick application at MS MAKE UP STUDIO',
+    alt: 'Lip brush satin lipstick application at MS MAKE UP STUDIO AND ACADEMY',
   },
 ];
 
@@ -81,7 +81,7 @@ export default function StorySection() {
               <div className="story-left-stagger mt-6 space-y-4 text-sm sm:text-[15px] leading-[1.68] text-[#4E4842] max-w-[490px]">
                 <p>
                   Driven by a desire to redefine beauty standards and celebrate individuality, we
-                  embarked on a mission at MS MAKE UP STUDIO to create an experience that not only
+                  embarked on a mission at MS MAKEUP STUDIO AND ACADEMY to create an experience that not only
                   delivers exceptional artistry but also fosters genuine confidence.
                 </p>
                 <p>
